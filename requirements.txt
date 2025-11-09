@@ -1,0 +1,2 @@
+# Optional: For YouTube video downloads
+yt-dlp>=2023.1.6
